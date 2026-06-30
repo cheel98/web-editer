@@ -1,0 +1,151 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+body {
+  margin: 0;
+  width: 320px;
+  color: #17202a;
+  background: #f7f8fb;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.popup-shell {
+  padding: 14px;
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+p {
+  margin: 0;
+}
+
+#pageLabel {
+  max-width: 220px;
+  margin-top: 3px;
+  overflow: hidden;
+  color: #667085;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.switch {
+  position: relative;
+  display: inline-flex;
+  width: 44px;
+  height: 24px;
+  flex: 0 0 auto;
+}
+
+.switch input {
+  opacity: 0;
+}
+
+.switch span {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #cfd6e4;
+  border-radius: 999px;
+  background: #d8dee9;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.switch span::after {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(24, 39, 75, 0.2);
+  content: "";
+  transition: transform 150ms ease;
+}
+
+.switch input:checked + span {
+  border-color: #1a73e8;
+  background: #1a73e8;
+}
+
+.switch input:checked + span::after {
+  transform: translateX(20px);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.stats div {
+  min-height: 58px;
+  border: 1px solid #d9deea;
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.stats span {
+  display: block;
+  margin-top: 6px;
+  color: #667085;
+  font-size: 12px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.actions button {
+  min-height: 34px;
+  border: 1px solid #cfd6e4;
+  border-radius: 7px;
+  background: #fff;
+  color: #17202a;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background: #eef2f7;
+}
+
+.actions .danger {
+  border-color: #efc0c0;
+  color: #b42318;
+}
+
+.status {
+  min-height: 16px;
+  margin-top: 10px;
+  color: #667085;
+  font-size: 12px;
+}

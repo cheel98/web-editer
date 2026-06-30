@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>web-editer</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-header">
+        <div>
+          <h1>web-editer</h1>
+          <p id="pageLabel">本地网页批注</p>
+        </div>
+        <label class="switch" title="启用或关闭选区批注菜单">
+          <input id="modeToggle" type="checkbox">
+          <span></span>
+        </label>
+      </header>
+
+      <section class="stats" aria-label="批注统计">
+        <div>
+          <strong id="annotationCount">0</strong>
+          <span>批注</span>
+        </div>
+        <div>
+          <strong id="historyCount">0</strong>
+          <span>历史</span>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button id="openHistory" type="button">历史</button>
+        <button id="clearPage" type="button" class="danger">清空</button>
+      </div>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
